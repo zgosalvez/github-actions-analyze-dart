@@ -28,6 +28,6 @@
     "@rollup/plugin-node-resolve": "^16.0.3",
     "eslint": "^10.11.0",
     "rollup": "^4.63.5",
-    "rollup-plugin-license": "^3.7.1"
+    "rollup-plugin-license": "^3.7.2"
   }
 }
